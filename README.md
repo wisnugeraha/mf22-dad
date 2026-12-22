@@ -19,3 +19,7 @@ python3 -P -s main.py out.txt    # optional explicit output path (local test)
 ```
 
 No dependencies. MIT licensed (see `LICENSE`).
+
+[![make.fun](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
+[![rank](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/wisnugeraha/mf22-dad/rank.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
+[![reward](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/wisnugeraha/mf22-dad/reward.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
